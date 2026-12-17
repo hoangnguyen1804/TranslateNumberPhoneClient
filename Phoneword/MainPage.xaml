@@ -9,10 +9,12 @@
         <Entry x:Name="PhoneNumberText"
                Text="1-555-NETMAUI" />
         <Button x:Name="TranslateButton"
-                Text="Translate" />
+                Text="Translate"
+                Clicked="OnTranslate" />
         <Button x:Name="CallButton"
                 Text="Call"
-                IsEnabled="False" />
+                IsEnabled="False"
+                Clicked="OnCall" />
     </VerticalStackLayout>
 
 </ContentPage>
